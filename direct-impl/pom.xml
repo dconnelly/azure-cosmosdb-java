@@ -35,9 +35,9 @@ SOFTWARE.
   <properties>
     <project.build.sourceEncoding>UTF-8</project.build.sourceEncoding>
     <test.groups>unit</test.groups>
-    <guava.version>27.0.1-jre</guava.version>
+    <guava.version>33.7.2-jre</guava.version>
     <metrics.version>4.1.0</metrics.version>
-    <micrometer.version>1.2.0</micrometer.version>
+    <micrometer.version>1.15.12</micrometer.version>
   </properties>
   <profiles>
     <profile>
